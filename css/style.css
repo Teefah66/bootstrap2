@@ -1,0 +1,18 @@
+/* Breakpoint for medium */
+@media (min-width: 768px){
+    .news-input{
+        width: 50%;
+    }
+}
+#boxes{
+    min-height: 400px;
+}
+#react img{
+    height: 400px;
+    width: 500px;
+}
+body::before{
+    display: block;
+    content: "";
+    height: 70px;
+}
